@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="210" viewBox="0 0 920 210" role="img" aria-label="xxh11432 profile banner">
+  <defs>
+    <pattern id="grid-light" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#e8eef5" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect x="0.5" y="0.5" width="919" height="209" rx="14" fill="#f8fafc" stroke="#d8e0eb"/>
+  <rect x="1" y="1" width="918" height="208" rx="13" fill="url(#grid-light)" opacity="0.9"/>
+
+  <!-- Subtle corner registration marks -->
+  <path d="M22 34 V22 H34 M886 22 H898 V34 M22 176 V188 H34 M886 188 H898 V176" fill="none" stroke="#2563eb" stroke-width="1.5" opacity="0.55"/>
+
+  <!-- Top bar -->
+  <circle cx="48" cy="44" r="4" fill="#059669"/>
+  <text x="60" y="48" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#475569" letter-spacing="1.2">00 / PROFILE LEDGER · CHONGQING UNIVERSITY</text>
+  <rect x="706" y="31" width="174" height="24" rx="12" fill="#d1fae5" stroke="#059669" stroke-opacity="0.35"/>
+  <circle cx="722" cy="43" r="3.5" fill="#059669"/>
+  <text x="733" y="47" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" fill="#059669">LIVE · gitstars.cn</text>
+
+  <!-- Main identity -->
+  <text x="44" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', Helvetica, Arial, sans-serif" font-size="34" font-weight="800" fill="#0f172a" letter-spacing="-0.6">熊潇华 <tspan font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="22" font-weight="500" fill="#2563eb">@xxh11432</tspan></text>
+  <text x="44" y="134" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', Helvetica, Arial, sans-serif" font-size="14.5" fill="#475569">Java 后端 · AI Agent / RAG · 全栈工程 · Android 原生客户端</text>
+
+  <!-- Terminal command line -->
+  <rect x="44" y="152" width="520" height="32" rx="8" fill="#ffffff" stroke="#d8e0eb"/>
+  <text x="58" y="172" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#2563eb">$</text>
+  <text x="72" y="172" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#0f172a">focus --core "Spring Boot · FastAPI/LangGraph · Qdrant · Next.js"</text>
+
+  <!-- Right side quick metrics -->
+  <rect x="614" y="76" width="266" height="108" rx="10" fill="#ffffff" stroke="#d8e0eb"/>
+  <text x="632" y="99" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#64748b" letter-spacing="1">SYSTEM SNAPSHOT · 2026-12-27</text>
+  <line x1="632" y1="108" x2="862" y2="108" stroke="#d8e0eb"/>
+  <text x="632" y="132" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#475569">location</text>
+  <text x="862" y="132" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#0f172a">重庆, CN</text>
+  <text x="632" y="153" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#475569">repos / ★</text>
+  <text x="862" y="153" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="600" fill="#d97706">7 / 7</text>
+  <text x="632" y="174" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#475569">site</text>
+  <text x="862" y="174" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="600" fill="#2563eb">xxh11432.github.io</text>
+</svg>
