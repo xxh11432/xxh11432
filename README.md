@@ -31,7 +31,7 @@
 
 ### `02 / FLAGSHIP` · [GitStarts](https://github.com/xxh11432/GitStarts) · [在线体验 →](https://www.gitstars.cn/)
 
-> **有个想法，先查开源档案。** 从「GitHub 热门仓库聚合」演进为「输入想法 → 匹配开源项目 → AI 深读 → 横向对比 → 决策沉淀」的 AI 开源方案决策平台。
+> **有个想法，先问一句。** 从「GitHub 热门仓库聚合」演进为「输入想法 → 匹配开源项目 → AI 深读 → 横向对比 → 决策沉淀」的 AI 开源方案决策平台。
 
 ```text
 用户想法 ──► 需求结构化 ──► 英文 query 归一化 & 子问题拆分
@@ -47,11 +47,13 @@
 | :---: | :---: | :---: | :---: | :---: |
 | **3,100** | **45** | **7** | **11** | **8** |
 
-<sub>数据来源：`www.gitstars.cn/api/meta` 快照（2026-12-27，Catalog v2）</sub>
-
 <p align="center">
   <a href="https://www.gitstars.cn/">
-    <img src="https://xxh11432.github.io/assets/images/gitstars-home.png" alt="GitStarts 首页预览" width="94%" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://xxh11432.github.io/assets/images/gitstars-home.png?v=20261227" />
+      <source media="(prefers-color-scheme: light)" srcset="https://xxh11432.github.io/assets/images/gitstars-home-light.png?v=20261227" />
+      <img src="https://xxh11432.github.io/assets/images/gitstars-home.png?v=20261227" alt="GitStarts 首页预览：有个想法，先问一句。" width="94%" />
+    </picture>
   </a>
 </p>
 
